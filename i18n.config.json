@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "fallbackLng": "pt-BR",
+  "defaultLocaleAtRoot": true,
+  "languages": [
+    {
+      "code": "pt-BR",
+      "label": "Português (Brasil)",
+      "detect": ["pt-BR", "pt-br", "pt"],
+      "dir": "ltr"
+    }
+  ]
+}

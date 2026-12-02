@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "site": {
+    "name": "CEMIQUE",
+    "default_title": "CEMIQUE — ateliê de pintura e experiências artísticas",
+    "title_template": "%s | CEMIQUE",
+    "description": "Ateliê de pintura para jovens adultos com oficinas, eventos, planos de créditos e participação avulsa. Materiais inclusos e espaço para criar.",
+    "default_social_image": "/images/og-cemique.jpg",
+    "default_social_image_size": {
+      "width": 1200,
+      "height": 630
+    },
+    "logo": "/icon-512.png"
+  },
+  "indexing": "index",
+  "ai": {
+    "search": true,
+    "ai_input": true,
+    "ai_train": false,
+    "llms_txt": false
+  },
+  "route_overrides": {}
+}
